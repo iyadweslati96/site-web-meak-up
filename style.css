@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial;
+    background: #fff8fb; /* rose très doux */
+    color: #2b2b2b;
+  }
+  
+
+  nav {
+    background: linear-gradient(90deg, #1f1f1f, #3a3a3a);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+
+  .logo {
+    color: #f7c6d9; /* rose luxe */
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+  }
+  
+  nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    color: #f7c6d9;
+  }
+  
+  
+  header {
+    background: linear-gradient(135deg, #f7c6d9, #ffffff);
+    text-align: center;
+    padding: 50px;
+    color: #2b2b2b;
+  }
+  
+
+  .hero {
+    text-align: center;
+    padding: 50px;
+  }
+  
+  .products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+  }
+  
+  
+  .card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border: 1px solid #f7c6d9;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+  }
+  
+
+  .btn {
+    background: #f7c6d9;
+    color: #1f1f1f;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .btn:hover {
+    background: #f3a9c5;
+  }
+  
+
+  footer {
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }     
